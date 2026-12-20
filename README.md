@@ -25,7 +25,7 @@ Intelligence artificielle, cybersécurité, cloud computing et réseaux, génie 
 | Projet | Ce qu'il fait | Période |
 |---|---|---|
 | **CIRTIGO** | Assistant bilingue qui guide les victimes de cybercriminalité, conçu et réalisé seul pendant mon stage à l'ANTIC. | 2026 |
-| **OPEN-EYES** | Canne intelligente pour personnes malvoyantes, co-conçue et réalisée en équipe jusqu'au prototype. | 2025 - 2026 |
 | **GANDAL** | Cloud privé de ma promotion : adresse, heure et configuration attribuées à chaque machine virtuelle. | 2026 |
+| **OPEN-EYES** | Canne intelligente pour personnes malvoyantes, co-conçue et réalisée en équipe jusqu'au prototype. | 2025 - 2026 |
 | **PharmaSign** | Matrices à LED animées sans microcontrôleur, en équipe. | 2026 |
 | **ALANYA** | Messagerie chiffrée avec groupes, fichiers et appels, co-conçue et développée en équipe. | 2024 - 2025 |
