@@ -1,12 +1,12 @@
 # Brian B. HEUDEP DJANDJA
 
 Élève-ingénieur en génie informatique, 5e année, à l'École Nationale Supérieure Polytechnique de Yaoundé (ENSPY, Cameroun).
-Intelligence artificielle, cybersécurité, cloud computing et réseaux, génie logiciel.
+Intelligence artificielle, Cybersécurité, Cloud computing & Réseaux, Génie logiciel.
 
 **Je cherche un stage de fin d'études à partir de février 2027.**
 *Final-year computer engineering student, looking for an internship from February 2027.*
 
-[LinkedIn](https://www.linkedin.com/in/brian-b-heudep-djandja-aaa9a6386)
+[LinkedIn](https://www.linkedin.com/in/brian-b-heudep-djandja)
 
 ## Projets
 
